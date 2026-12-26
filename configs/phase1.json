@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "model_fit_sources": 1760,
+  "policy_fit_sources": 377,
+  "policy_val_sources": 378,
+  "fusion_fit_sources": 95,
+  "risk_calibration_sources": 283,
+  "expected_total_rows": 17617,
+  "expected_total_sources": 2965,
+  "expected_official_test_rows": 2675,
+  "expected_official_test_sources": 450,
+  "paper_reference": {
+    "model_fit": {"rows": 10450, "sources": 1760, "positive_percent": 44.51},
+    "policy_fit": {"rows": 2244, "sources": 377, "positive_percent": 44.83},
+    "policy_val": {"rows": 2248, "sources": 378, "positive_percent": 46.31},
+    "fusion_fit": {"rows": 561, "sources": 95},
+    "risk_calibration": {"rows": 1687, "sources": 283},
+    "test": {"rows": 2675, "sources": 450, "positive_percent": 35.25}
+  }
+}

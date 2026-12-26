@@ -1,0 +1,19 @@
+test_bad_label (test_data.DataTests.test_bad_label) ... ok
+test_duplicate_response_fails (test_data.DataTests.test_duplicate_response_fails) ... ok
+test_duplicate_source_fails (test_data.DataTests.test_duplicate_source_fails) ... ok
+test_empty_context_fails_not_silently_drops (test_data.DataTests.test_empty_context_fails_not_silently_drops) ... ok
+test_join_filter_and_strict_subset (test_data.DataTests.test_join_filter_and_strict_subset) ... ok
+test_labels_do_not_influence_partition (test_data.DataTests.test_labels_do_not_influence_partition) ... ok
+test_leakage_free_and_reproducible (test_data.DataTests.test_leakage_free_and_reproducible) ... ok
+test_missing_source_fails (test_data.DataTests.test_missing_source_fails) ... ok
+test_official_train_test_overlap_rejected_before_filter (test_data.DataTests.test_official_train_test_overlap_rejected_before_filter) ... ok
+test_primary_and_strict_labels (test_data.DataTests.test_primary_and_strict_labels) ... ok
+test_tampered_assignment_fails (test_data.DataTests.test_tampered_assignment_fails) ... ok
+test_task_context_representations (test_data.DataTests.test_task_context_representations) ... ok
+test_wrong_official_test_membership_fails (test_data.DataTests.test_wrong_official_test_membership_fails) ... ok
+test_end_to_end_with_fixture (test_prepare.PrepareTests.test_end_to_end_with_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.091s
+
+OK

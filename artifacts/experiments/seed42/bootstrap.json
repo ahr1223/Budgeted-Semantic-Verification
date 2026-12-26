@@ -1,0 +1,9 @@
+{
+  "sources": 450,
+  "requested": 1000,
+  "valid": 1000,
+  "observed_delta": 0.004493423034441224,
+  "ci95_low": 0.002042534803384255,
+  "ci95_high": 0.006912327007832381,
+  "one_sided_bootstrap_tail_plus_one": 0.000999000999000999
+}

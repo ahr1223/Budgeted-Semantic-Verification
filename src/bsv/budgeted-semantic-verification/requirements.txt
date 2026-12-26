@@ -1,0 +1,10 @@
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+numpy>=1.26,<3
+joblib>=1.3
+threadpoolctl>=3.2
+transformers==4.48.3
+sentencepiece
+safetensors
+matplotlib

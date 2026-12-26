@@ -1,0 +1,9 @@
+{
+  "seeds": 5,
+  "nonabstaining_target_met": 5,
+  "nonabstaining_runs": 5,
+  "mean_test_risk": 0.06778034154026824,
+  "sd_test_risk": 0.011155547611930418,
+  "mean_test_coverage": 0.2758130841121495,
+  "sd_test_coverage": 0.0836382913935377
+}

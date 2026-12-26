@@ -1,0 +1,254 @@
+{
+  "scope": "Verified metadata from all official repository JSONL records via GitHub, then ran the same Phase 1 partition and summary functions locally on those records. Full raw-text pipeline was tested separately using fixtures, not executed on the full corpus here.",
+  "upstream_blob_shas": {
+    "dataset/response.jsonl": "f9ae5913fb9976684f3e13be3cd3465062db54cc",
+    "dataset/source_info.jsonl": "119277774009f110aa58596b93f9512f62594a89"
+  },
+  "raw_responses": 17790,
+  "raw_sources": 2965,
+  "quality_counts": {
+    "good": 17617,
+    "incorrect_refusal": 144,
+    "truncated": 29
+  },
+  "source_info_types": [
+    {
+      "task_type": "Data2txt",
+      "source_info_type": "object",
+      "count": 1033
+    },
+    {
+      "task_type": "QA",
+      "source_info_type": "object",
+      "count": 989
+    },
+    {
+      "task_type": "Summary",
+      "source_info_type": "string",
+      "count": 943
+    }
+  ],
+  "seed": 42,
+  "source_overlap": 0,
+  "official_test_unchanged": true,
+  "summary": {
+    "model_fit": {
+      "rows": 10463,
+      "sources": 1760,
+      "positive_count": 4700,
+      "positive_percent": 44.92,
+      "strict_positive_count": 4282,
+      "strict_positive_percent": 40.93,
+      "task_rows": {
+        "Data2txt": 3706,
+        "QA": 3430,
+        "Summary": 3327
+      }
+    },
+    "policy_fit": {
+      "rows": 2243,
+      "sources": 377,
+      "positive_count": 1009,
+      "positive_percent": 44.98,
+      "strict_positive_count": 913,
+      "strict_positive_percent": 40.7,
+      "task_rows": {
+        "Data2txt": 792,
+        "QA": 737,
+        "Summary": 714
+      }
+    },
+    "fusion_fit": {
+      "rows": 561,
+      "sources": 95,
+      "positive_count": 257,
+      "positive_percent": 45.81,
+      "strict_positive_count": 235,
+      "strict_positive_percent": 41.89,
+      "task_rows": {
+        "Data2txt": 179,
+        "QA": 196,
+        "Summary": 186
+      }
+    },
+    "risk_calibration": {
+      "rows": 1675,
+      "sources": 283,
+      "positive_count": 732,
+      "positive_percent": 43.7,
+      "strict_positive_count": 667,
+      "strict_positive_percent": 39.82,
+      "task_rows": {
+        "Data2txt": 618,
+        "QA": 529,
+        "Summary": 528
+      }
+    },
+    "test": {
+      "rows": 2675,
+      "sources": 450,
+      "positive_count": 943,
+      "positive_percent": 35.25,
+      "strict_positive_count": 894,
+      "strict_positive_percent": 33.42,
+      "task_rows": {
+        "Data2txt": 900,
+        "QA": 875,
+        "Summary": 900
+      }
+    },
+    "policy_val": {
+      "rows": 2236,
+      "sources": 378,
+      "positive_count": 989,
+      "positive_percent": 44.23,
+      "strict_positive_count": 902,
+      "strict_positive_percent": 40.34,
+      "task_rows": {
+        "Data2txt": 797,
+        "QA": 725,
+        "Summary": 714
+      }
+    },
+    "total": {
+      "rows": 17617,
+      "sources": 2965,
+      "positive_count": 7641,
+      "positive_percent": 43.37,
+      "strict_positive_count": 6991,
+      "strict_positive_percent": 39.68,
+      "task_rows": {
+        "Data2txt": 6195,
+        "QA": 5767,
+        "Summary": 5655
+      }
+    }
+  },
+  "paper_comparison": [
+    {
+      "partition": "model_fit",
+      "metric": "rows",
+      "paper": 10450,
+      "observed": 10463,
+      "difference": 13
+    },
+    {
+      "partition": "model_fit",
+      "metric": "sources",
+      "paper": 1760,
+      "observed": 1760,
+      "difference": 0
+    },
+    {
+      "partition": "model_fit",
+      "metric": "positive_percent",
+      "paper": 44.51,
+      "observed": 44.92,
+      "difference": 0.41
+    },
+    {
+      "partition": "policy_fit",
+      "metric": "rows",
+      "paper": 2244,
+      "observed": 2243,
+      "difference": -1
+    },
+    {
+      "partition": "policy_fit",
+      "metric": "sources",
+      "paper": 377,
+      "observed": 377,
+      "difference": 0
+    },
+    {
+      "partition": "policy_fit",
+      "metric": "positive_percent",
+      "paper": 44.83,
+      "observed": 44.98,
+      "difference": 0.15
+    },
+    {
+      "partition": "policy_val",
+      "metric": "rows",
+      "paper": 2248,
+      "observed": 2236,
+      "difference": -12
+    },
+    {
+      "partition": "policy_val",
+      "metric": "sources",
+      "paper": 378,
+      "observed": 378,
+      "difference": 0
+    },
+    {
+      "partition": "policy_val",
+      "metric": "positive_percent",
+      "paper": 46.31,
+      "observed": 44.23,
+      "difference": -2.08
+    },
+    {
+      "partition": "fusion_fit",
+      "metric": "rows",
+      "paper": 561,
+      "observed": 561,
+      "difference": 0
+    },
+    {
+      "partition": "fusion_fit",
+      "metric": "sources",
+      "paper": 95,
+      "observed": 95,
+      "difference": 0
+    },
+    {
+      "partition": "risk_calibration",
+      "metric": "rows",
+      "paper": 1687,
+      "observed": 1675,
+      "difference": -12
+    },
+    {
+      "partition": "risk_calibration",
+      "metric": "sources",
+      "paper": 283,
+      "observed": 283,
+      "difference": 0
+    },
+    {
+      "partition": "test",
+      "metric": "rows",
+      "paper": 2675,
+      "observed": 2675,
+      "difference": 0
+    },
+    {
+      "partition": "test",
+      "metric": "sources",
+      "paper": 450,
+      "observed": 450,
+      "difference": 0
+    },
+    {
+      "partition": "test",
+      "metric": "positive_percent",
+      "paper": 35.25,
+      "observed": 35.25,
+      "difference": 0.0
+    }
+  ],
+  "connector_full_record_schema_audit": {
+    "badImplicit": 0,
+    "emptyContext": 0,
+    "invalidQAQuestion": 0,
+    "invalidSourceInfo": 0,
+    "invalidGoodResponse": 0,
+    "emptyGoodResponse": 0,
+    "invalidGoodModel": 0,
+    "invalidIDs": 0,
+    "recordsChecked": 20755,
+    "spanCount": 14226
+  },
+  "schema_audit_scope": "Independent full JSONL connector pass checked fields, context emptiness, retained response emptiness and implicit_true types; not a full local raw-text CLI execution."
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "budgeted-semantic-verification"
+version = "0.1.0"
+description = "Source-disjoint RAGTruth verification research pipeline"
+requires-python = ">=3.11"
+dependencies = ["pandas==2.2.3", "scikit-learn==1.8.0", "scipy==1.17.0"]
+
+[project.scripts]
+bsv-prepare = "bsv.prepare:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
