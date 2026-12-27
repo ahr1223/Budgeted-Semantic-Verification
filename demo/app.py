@@ -2,6 +2,12 @@ from pathlib import Path
 
 import streamlit as st
 
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
 from bsv.inference import load_artifacts, verify
 from bsv.nli import NLIVerifier
 from bsv.routing import BUDGETS
