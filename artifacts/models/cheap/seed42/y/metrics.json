@@ -1,0 +1,85 @@
+{
+  "seed": 42,
+  "label": "y",
+  "model_fit_rows": 10463,
+  "policy_fit_rows": 2243,
+  "fusion_fit_rows": 561,
+  "tfidf_features": 3000,
+  "evidence_features": 23,
+  "total_features": 3023,
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "iterations": 190
+  },
+  "platt": {
+    "slope": 1.0066261920329427,
+    "intercept": -0.17285695799245135,
+    "regularization": "none",
+    "class_weight": null
+  },
+  "diagnostic_metrics": {
+    "fusion_fit": {
+      "uncalibrated": {
+        "auroc": 0.8564919107106287,
+        "average_precision": 0.8612396392149093,
+        "brier": 0.15088888311993534,
+        "f1_at_0_5": 0.7494908350305499
+      },
+      "platt_calibrated": {
+        "auroc": 0.8564919107106287,
+        "average_precision": 0.8612396392149093,
+        "brier": 0.14985590401466778,
+        "f1_at_0_5": 0.7452631578947368
+      }
+    }
+  },
+  "cpu_latency": {
+    "partition": "fusion_fit",
+    "queries": 50,
+    "threads": 1,
+    "mean_ms": 2.1767920000000003,
+    "median_ms": 2.1237,
+    "p95_ms": 2.90497,
+    "scope": "Single-query feature extraction, transform, classification and calibration",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+  },
+  "test_metrics": "Deferred to Phase 6",
+  "risk_calibration_metrics": "Deferred to Phase 5",
+  "dataset_partition_sha256": {
+    "model_fit": "5b5f6e1228647a23d08183787b792e918f2d7de347afab9d2d1f9bc6ae3ba801",
+    "policy_fit": "72db375e4944ca899d4ace8cca4c45605aef2123640a4db8c1208559381d5aa0",
+    "fusion_fit": "7e10f1f91a6d22ecab227064a4d6028ac1ca1423834a3bbd3e7fd7c03e5862b4",
+    "risk_calibration": "2d6427c33ea79b54b3c94e3151a4ec3cd692cd3ac0d4c561cfd304e8f6b863e2",
+    "test": "f946fe38e601eb1ad7b669317be1e468b0adfe87c33be6361628e3860bd7459c"
+  },
+  "python": "3.13.14",
+  "scikit_learn": "1.8.0",
+  "feature_names": [
+    "response_words",
+    "context_words",
+    "response_chars",
+    "context_chars",
+    "response_context_word_ratio",
+    "sentence_count",
+    "sentence_mean_words",
+    "sentence_max_words",
+    "sentence_std_words",
+    "sentence_min_words",
+    "jaccard",
+    "unigram_recall",
+    "bigram_recall",
+    "trigram_recall",
+    "number_mentions",
+    "unsupported_number_mentions",
+    "unsupported_number_ratio",
+    "capitalized_mentions",
+    "unsupported_capitalized_mentions",
+    "unsupported_capitalized_ratio",
+    "task_qa",
+    "task_summary",
+    "task_data2txt"
+  ]
+}
